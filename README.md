@@ -1,6 +1,6 @@
 # GoodManShield
 
-GoodManShield is an automated security reconnaissance and vulnerability assessment tool developed by GoodManRuto. Designed for penetration testers and cybersecurity professionals, it provides rapid security header auditing, targeted port scanning, and an integrated license-key authentication system.
+GoodManShield is an automated security reconnaissance and vulnerability assessment tool developed by GoodManRuto. Designed for penetration testers and cybersecurity professionals, it provides rapid security header auditing and targeted port scanning.
 
 ---
 
