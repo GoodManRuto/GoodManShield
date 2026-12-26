@@ -6,33 +6,24 @@ GoodManShield is an automated security reconnaissance and vulnerability assessme
 
 ## License Activation Key
 
-To access and use the tool, enter the default authorization key:
-
+```
 GOODMAN-2026-PRO
-
----
+```
 
 ## Installation and Usage
 
-### On Kali Linux / Linux
-
-1. Clone the repository:
+```bash
 git clone https://github.com/GoodManRuto/CypheerShield.git
-
-2. Navigate to the project directory:
 cd CypheerShield
-
-3. Install required dependencies:
-pip install requests
-
-4. Execute the application:
+pip install -r requirements.txt
 python3 goodman_shield.py
+```
 
 ---
 
 ## Key Features
 
-* License Authorization System: Secures tool usage with built-in key verification.
+* License Authorization System: Asks for the key above before opening the menu.
 * Security Header Auditor: Analyzes web applications for missing security headers (CSP, HSTS, X-Frame-Options).
 * Port Reconnaissance: Performs fast TCP connection checks on standard open ports.
 * Cross-Platform Support: Compatible with Kali Linux, Ubuntu, Debian, and Linux-based environments.

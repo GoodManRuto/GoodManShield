@@ -50,7 +50,12 @@ def header_check(target):
 
 def port_scan(target):
     print(f"\n{YELLOW}[*] Scanning Common Ports on: {target}{RESET}")
-    target_ip = target.replace("https://", "").replace("http://", "").split("/")[0]
+    target_ip = target.replace("https://", "").replace("http://", "").split("/")[0].split(":")[0]
+    try:
+        target_ip = socket.gethostbyname(target_ip)
+    except (OSError, UnicodeError):
+        print(f"{RED}[-] Could not resolve: {target}{RESET}")
+        return
     ports = [21, 22, 80, 443, 3306, 8080]
     for port in ports:
         s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
