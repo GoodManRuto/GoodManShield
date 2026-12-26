@@ -11,26 +11,12 @@ CYAN = "\033[1;36m"
 YELLOW = "\033[1;33m"
 RESET = "\033[0m"
 
-VALID_KEY = "GOODMAN-2026-PRO"
-
 def banner():
     os.system('clear' if os.name == 'posix' else 'cls')
     print(f"{CYAN}")
     print("  === GoodManShield ===")
     print(f"  {YELLOW}[ Created by GoodManRuto ]{CYAN}")
     print(f"{RESET}")
-
-def authenticate():
-    banner()
-    print(f"{YELLOW}[!] Access Restricted! License Key Required.{RESET}")
-    user_key = input(f"{CYAN}[*] Enter License Key: {RESET}").strip()
-    
-    if user_key == VALID_KEY:
-        print(f"{GREEN}[+] Key Validated Successfully! Welcome GoodManRuto.{RESET}\n")
-        input("Press Enter to open dashboard...")
-    else:
-        print(f"{RED}[-] Invalid Key! Access Denied.{RESET}")
-        sys.exit(1)
 
 def header_check(target):
     print(f"\n{YELLOW}[*] Checking Security Headers for: {target}{RESET}")
@@ -68,7 +54,6 @@ def port_scan(target):
         s.close()
 
 def main():
-    authenticate()
     while True:
         banner()
         print(f"{CYAN}1. Security Headers Audit")

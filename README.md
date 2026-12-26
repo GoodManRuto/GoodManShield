@@ -4,12 +4,6 @@ GoodManShield is an automated security reconnaissance and vulnerability assessme
 
 ---
 
-## License Activation Key
-
-```
-GOODMAN-2026-PRO
-```
-
 ## Installation and Usage
 
 ```bash
@@ -23,7 +17,6 @@ python3 goodman_shield.py
 
 ## Key Features
 
-* License Authorization System: Asks for the key above before opening the menu.
 * Security Header Auditor: Analyzes web applications for missing security headers (CSP, HSTS, X-Frame-Options).
 * Port Reconnaissance: Performs fast TCP connection checks on standard open ports.
 * Cross-Platform Support: Compatible with Kali Linux, Ubuntu, Debian, and Linux-based environments.
