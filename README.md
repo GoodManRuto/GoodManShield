@@ -1,6 +1,6 @@
-# CypheerShield
+# GoodManShield
 
-CypheerShield is an automated security reconnaissance and vulnerability assessment tool developed by Cypheeeeer7. Designed for penetration testers and cybersecurity professionals, it provides rapid security header auditing, targeted port scanning, and an integrated license-key authentication system.
+GoodManShield is an automated security reconnaissance and vulnerability assessment tool developed by GoodManRuto. Designed for penetration testers and cybersecurity professionals, it provides rapid security header auditing, targeted port scanning, and an integrated license-key authentication system.
 
 ---
 
@@ -8,7 +8,7 @@ CypheerShield is an automated security reconnaissance and vulnerability assessme
 
 To access and use the tool, enter the default authorization key:
 
-CYPHEER-2026-PRO
+GOODMAN-2026-PRO
 
 ---
 
@@ -17,7 +17,7 @@ CYPHEER-2026-PRO
 ### On Kali Linux / Linux
 
 1. Clone the repository:
-git clone https://github.com/Cypheeeeer7/CypheerShield.git
+git clone https://github.com/GoodManRuto/CypheerShield.git
 
 2. Navigate to the project directory:
 cd CypheerShield
@@ -26,7 +26,7 @@ cd CypheerShield
 pip install requests
 
 4. Execute the application:
-python3 CypheerShield.py
+python3 goodman_shield.py
 
 ---
 
@@ -39,5 +39,5 @@ python3 CypheerShield.py
 
 ---
 
-Author: Cypheeeeer7
-Repository: https://github.com/Cypheeeeer7/CypheerShield
+Author: GoodManRuto
+Repository: https://github.com/GoodManRuto/CypheerShield

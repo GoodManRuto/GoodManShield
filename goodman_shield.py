@@ -11,17 +11,13 @@ CYAN = "\033[1;36m"
 YELLOW = "\033[1;33m"
 RESET = "\033[0m"
 
-VALID_KEY = "CYPHEER-2026-PRO"
+VALID_KEY = "GOODMAN-2026-PRO"
 
 def banner():
     os.system('clear' if os.name == 'posix' else 'cls')
     print(f"{CYAN}")
-    print("  ____                  _                      ____  _     _ ")
-    print(" / ___| _   _ _ __  | |__   ___  ___ _ __ / ___|| |__ (_) ___| | __| |")
-    print("| |  _ | | | | '_ \ | '_ \ / _ \/ _ \ '__|\___ \| '_ \| |/ _ \ |/ _` |")
-    print("| |_| || |_| | |_) || | | |  __/  __/ |    ___) | | | | |  __/ | (_| |")
-    print(" \____| \__, | .__/ |_| |_|\___|\___|_|   |____/|_| |_|_|\___|_|\__,_|")
-    print(f"        |___/|_|      {YELLOW}[ Created by Cypheeeeer7 ]{CYAN}")
+    print("  === GoodManShield ===")
+    print(f"  {YELLOW}[ Created by GoodManRuto ]{CYAN}")
     print(f"{RESET}")
 
 def authenticate():
@@ -30,7 +26,7 @@ def authenticate():
     user_key = input(f"{CYAN}[*] Enter License Key: {RESET}").strip()
     
     if user_key == VALID_KEY:
-        print(f"{GREEN}[+] Key Validated Successfully! Welcome Cypheeeeer7.{RESET}\n")
+        print(f"{GREEN}[+] Key Validated Successfully! Welcome GoodManRuto.{RESET}\n")
         input("Press Enter to open dashboard...")
     else:
         print(f"{RED}[-] Invalid Key! Access Denied.{RESET}")
@@ -84,7 +80,7 @@ def main():
             port_scan(t)
             input("\nPress Enter to return...")
         elif choice == '3':
-            print(f"{GREEN}Thanks for using CypheerShield!{RESET}")
+            print(f"{GREEN}Thanks for using GoodManShield!{RESET}")
             sys.exit(0)
 
 if __name__ == "__main__":
