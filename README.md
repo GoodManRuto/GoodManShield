@@ -7,8 +7,8 @@ GoodManShield is an automated security reconnaissance and vulnerability assessme
 ## Installation and Usage
 
 ```bash
-git clone https://github.com/GoodManRuto/CypheerShield.git
-cd CypheerShield
+git clone https://github.com/GoodManRuto/GoodManShield.git
+cd GoodManShield
 pip install -r requirements.txt
 python3 goodman_shield.py
 ```
@@ -24,4 +24,4 @@ python3 goodman_shield.py
 ---
 
 Author: GoodManRuto
-Repository: https://github.com/GoodManRuto/CypheerShield
+Repository: https://github.com/GoodManRuto/GoodManShield
